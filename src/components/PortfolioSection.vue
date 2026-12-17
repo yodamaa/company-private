@@ -16,6 +16,10 @@ const filteredPortofolio = computed(() => {
   if (activeKategori.value === 'Semua') return props.portofolio
   return props.portofolio.filter((p) => p.kategori === activeKategori.value)
 })
+
+// Ambil API key dari environment (akan di-replace Vite saat build)
+const SCREENSHOT_API_KEY = import.meta.env.VITE_SCREENSHOT_API_KEY || ''
+const screenshotBaseURL = `https://api.screenshotmachine.com/?key=${SCREENSHOT_API_KEY}&url=`
 </script>
 
 <template>
@@ -47,7 +51,7 @@ const filteredPortofolio = computed(() => {
       <div v-if="filteredPortofolio.length" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         <article v-for="proyek in filteredPortofolio" :key="proyek.id" class="border border-charcoal flex flex-col bg-paper">
           <div class="aspect-[4/3] border-b border-charcoal overflow-hidden">
-            <img
+            <!-- <img
               v-if="proyek.gambar_url"
               :src="proyek.gambar_url"
               :alt="proyek.judul"
@@ -55,10 +59,10 @@ const filteredPortofolio = computed(() => {
               width="600"
               height="450"
               loading="lazy"
-            />
+            /> -->
             <img
-              v-else-if="proyek.link_demo"
-              :src="`https://api.screenshotmachine.com/?key=YOUR_API_KEY&url=${encodeURIComponent(proyek.link_demo)}&dimension=600x450`"
+              v-if="proyek.link_demo"
+              :src="screenshotBaseURL + encodeURIComponent(proyek.link_demo) + '&dimension=600x450'"
               :alt="proyek.judul"
               class="w-full h-full object-cover"
               width="600"
