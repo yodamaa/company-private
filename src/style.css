@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'PT Sans', sans-serif;
+    background-color: #FAF8F4;
+    color: #18181A;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Crimson Pro', serif;
+  }
+}
+
+@layer utilities {
+  .font-mono-tech {
+    font-family: 'IBM Plex Mono', monospace;
+  }
+}
+
+/* Drafting paper grid: identity motif of Rakit Kerja (design system R-07) */
+.hero-grid {
+  background-color: #FAF8F4;
+  background-image:
+    linear-gradient(to right, rgba(184, 198, 217, 0.55) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(184, 198, 217, 0.55) 1px, transparent 1px),
+    linear-gradient(to right, rgba(221, 228, 238, 0.7) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(221, 228, 238, 0.7) 1px, transparent 1px);
+  background-size: 96px 96px, 96px 96px, 24px 24px, 24px 24px;
+}
+
+.thumb-grid {
+  background-color: #F4F1EA;
+  background-image:
+    linear-gradient(to right, #DDE4EE 1px, transparent 1px),
+    linear-gradient(to bottom, #DDE4EE 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+/* Visible keyboard focus, replaces removed outline (R-32) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #C84B31;
+  outline-offset: 2px;
+}
+
+/* Motion dial is 1: hover/active only, no load animation, no loops */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
