@@ -5,7 +5,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rakit Kerja - Aplikasi web, pembukuan, dan otomasi Google Sheets</title>
-  <meta name="description" content="Rakit Kerja merakit aplikasi web ringan, pembukuan, dan otomasi Google Workspace untuk klinik, kafe, dan distributor lokal." />
+  <meta name="description"
+    content="Rakit Kerja merakit aplikasi web ringan, pembukuan, dan otomasi Google Workspace untuk klinik, kafe, dan distributor lokal." />
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -133,7 +134,8 @@
           <a href="#tim"
             class="px-3 py-2 font-mono-tech text-[11px] uppercase tracking-wider text-charcoal/70 hover:text-charcoal hover:bg-charcoal/5 transition-colors duration-100">Tim</a>
           <a href="#kontak"
-            class="ml-2 px-4 py-2.5 bg-terracotta text-white font-mono-tech text-[11px] uppercase tracking-wider hover:bg-charcoal transition-colors duration-100">Jadwalkan diskusi</a>
+            class="ml-2 px-4 py-2.5 bg-terracotta text-white font-mono-tech text-[11px] uppercase tracking-wider hover:bg-charcoal transition-colors duration-100">Jadwalkan
+            diskusi</a>
         </nav>
 
         <!-- Mobile Menu Toggle -->
@@ -161,7 +163,8 @@
         <a @click="mobileMenuOpen = false" href="#tim"
           class="block py-3 font-mono-tech text-[11px] uppercase tracking-wider text-charcoal/80 hover:text-charcoal border-b border-gridminor">Tim</a>
         <a @click="mobileMenuOpen = false" href="#kontak"
-          class="block mt-3 py-3 px-4 text-center bg-terracotta text-white font-mono-tech text-[11px] uppercase tracking-wider">Jadwalkan diskusi</a>
+          class="block mt-3 py-3 px-4 text-center bg-terracotta text-white font-mono-tech text-[11px] uppercase tracking-wider">Jadwalkan
+          diskusi</a>
       </div>
     </header>
 
@@ -170,7 +173,8 @@
       class="bg-ice border-b border-construction text-construction text-xs py-2.5 px-4 text-center">
       <span class="font-mono-tech uppercase tracking-wider text-[10px]">Mode pratinjau</span>
       <span class="mx-2 text-construction/40">/</span>
-      Data contoh. Isi <code class="font-mono-tech font-medium bg-paper px-1 border border-construction/30">API_URL</code>
+      Data contoh. Isi <code
+        class="font-mono-tech font-medium bg-paper px-1 border border-construction/30">API_URL</code>
       dengan URL deployment Apps Script <code class="font-mono-tech">/exec</code> untuk terhubung ke Google Sheets.
     </div>
 
@@ -191,11 +195,13 @@
 
       <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32">
         <div class="max-w-3xl">
-          <p class="font-mono-tech text-[11px] uppercase tracking-widest text-construction mb-5 flex items-center gap-3">
+          <p
+            class="font-mono-tech text-[11px] uppercase tracking-widest text-construction mb-5 flex items-center gap-3">
             <span class="w-8 h-px bg-construction inline-block" aria-hidden="true"></span>
             Studio aplikasi web &amp; otomasi
           </p>
-          <h1 class="font-serif text-3xl sm:text-5xl lg:text-[56px] font-semibold leading-[1.08] tracking-tight text-charcoal">
+          <h1
+            class="font-serif text-3xl sm:text-5xl lg:text-[56px] font-semibold leading-[1.08] tracking-tight text-charcoal">
             {{ info.tagline }}
           </h1>
           <p class="mt-6 text-base sm:text-lg text-charcoal/80 leading-relaxed max-w-2xl">
@@ -204,7 +210,7 @@
           <div class="mt-9 flex flex-wrap gap-3">
             <a href="#kontak"
               class="px-6 py-3.5 bg-terracotta text-white font-mono-tech text-[11px] uppercase tracking-wider hover:bg-charcoal transition-colors duration-100">
-              Jadwalkan diskusi 20 menit
+              Jadwalkan diskusi
             </a>
             <a href="#portofolio"
               class="px-6 py-3.5 border border-charcoal text-charcoal font-mono-tech text-[11px] uppercase tracking-wider hover:bg-charcoal hover:text-paper transition-colors duration-100">
@@ -225,8 +231,7 @@
     </section>
 
     <!-- Loading skeleton -->
-    <div v-if="loading" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-24" role="status"
-      aria-live="polite">
+    <div v-if="loading" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-24" role="status" aria-live="polite">
       <div class="border border-charcoal p-6 sm:p-10">
         <div class="h-3 w-24 bg-gridminor mb-5"></div>
         <div class="h-8 w-2/3 bg-gridminor mb-3"></div>
@@ -277,7 +282,8 @@
                     <span class="font-serif text-3xl font-semibold tabular-nums">{{ layanan.length }}</span>
                   </div>
                   <div class="flex items-baseline justify-between gap-4 border-b border-gridmajor pb-4">
-                    <span class="font-mono-tech text-[10px] uppercase tracking-wider text-charcoal/60">Studi kasus</span>
+                    <span class="font-mono-tech text-[10px] uppercase tracking-wider text-charcoal/60">Studi
+                      kasus</span>
                     <span class="font-serif text-3xl font-semibold tabular-nums">{{ portofolio.length }}</span>
                   </div>
                   <div class="flex items-baseline justify-between gap-4 border-b border-gridmajor pb-4">
@@ -325,7 +331,8 @@
                   <img v-if="item.ikon_url" :src="item.ikon_url" :alt="item.judul"
                     class="w-8 h-8 object-cover border border-charcoal" width="32" height="32" />
                   <span v-else
-                    class="font-mono-tech text-[10px] uppercase tracking-wider text-construction border border-construction/30 px-2 py-0.5">{{ item.id }}</span>
+                    class="font-mono-tech text-[10px] uppercase tracking-wider text-construction border border-construction/30 px-2 py-0.5">{{
+                    item.id }}</span>
                   <h3 class="font-serif text-xl font-semibold">{{ item.judul }}</h3>
                 </div>
                 <p class="text-sm text-charcoal/75 leading-relaxed max-w-xl">{{ item.deskripsi }}</p>
@@ -333,7 +340,8 @@
               <div
                 class="sm:col-span-3 flex sm:flex-col sm:items-end justify-between sm:justify-center gap-2 sm:text-right">
                 <span class="font-mono-tech text-[10px] uppercase tracking-wider text-charcoal/50">Mulai dari</span>
-                <span class="font-mono-tech text-sm font-medium tabular-nums text-construction">{{ formatRupiah(item.harga_mulai) }}</span>
+                <span class="font-mono-tech text-sm font-medium tabular-nums text-construction">{{
+                  formatRupiah(item.harga_mulai) }}</span>
                 <a href="#kontak"
                   class="font-mono-tech text-[10px] uppercase tracking-wider text-charcoal hover:text-terracotta transition-colors duration-100">Diskusikan</a>
               </div>
@@ -358,8 +366,8 @@
               <h2 class="font-serif text-2xl sm:text-3xl font-semibold">Proyek yang sudah berjalan</h2>
             </div>
             <div class="flex flex-wrap gap-2" role="group" aria-label="Filter kategori portofolio">
-              <button v-for="kat in kategoriPortofolio" :key="kat" @click="activeKategori = kat" :aria-pressed="activeKategori === kat"
-                :class="[
+              <button v-for="kat in kategoriPortofolio" :key="kat" @click="activeKategori = kat"
+                :aria-pressed="activeKategori === kat" :class="[
                   'px-3.5 py-2 text-[10px] font-mono-tech uppercase tracking-wider transition-colors duration-100 border',
                   activeKategori === kat
                     ? 'bg-construction text-white border-construction'
@@ -383,8 +391,8 @@
               </div>
               <div class="p-5 flex-1 flex flex-col">
                 <div class="flex items-center justify-between gap-2 mb-3">
-                  <span
-                    class="font-mono-tech text-[10px] uppercase tracking-wider text-construction">{{ proyek.kategori }}</span>
+                  <span class="font-mono-tech text-[10px] uppercase tracking-wider text-construction">{{ proyek.kategori
+                    }}</span>
                   <span class="font-mono-tech text-[10px] uppercase tracking-wider text-charcoal/50">{{ proyek.klien
                     }}</span>
                 </div>
@@ -441,7 +449,7 @@
             <p class="font-mono-tech text-[11px] uppercase tracking-widest text-construction mb-3">05 / Kontak</p>
             <h2 class="font-serif text-2xl sm:text-3xl font-semibold">Mari mulai dari alur kerja Anda</h2>
             <p class="mt-4 text-sm text-charcoal/75 leading-relaxed max-w-md">Kirim pesan lewat formulir. Data masuk ke
-              Google Sheets kami, lalu tim menghubungi Anda untuk menjadwalkan diskusi 20 menit.</p>
+              Google Sheets kami, lalu tim menghubungi Anda untuk menjadwalkan diskusi .</p>
 
             <div class="mt-8 space-y-5">
               <div v-if="info.email">
@@ -465,13 +473,15 @@
             <form @submit.prevent="kirimPesan" class="border border-charcoal p-6 sm:p-8 space-y-5">
               <div class="grid sm:grid-cols-2 gap-4">
                 <div>
-                  <label for="nama" class="block font-mono-tech text-[10px] uppercase tracking-wider text-charcoal mb-1.5">Nama
+                  <label for="nama"
+                    class="block font-mono-tech text-[10px] uppercase tracking-wider text-charcoal mb-1.5">Nama
                     lengkap *</label>
                   <input v-model="form.nama" id="nama" name="nama" type="text" required placeholder="Nama Anda"
                     class="w-full border border-charcoal bg-paper px-3.5 py-2.5 text-sm placeholder:text-charcoal/40 focus:border-terracotta" />
                 </div>
                 <div>
-                  <label for="email" class="block font-mono-tech text-[10px] uppercase tracking-wider text-charcoal mb-1.5">Email</label>
+                  <label for="email"
+                    class="block font-mono-tech text-[10px] uppercase tracking-wider text-charcoal mb-1.5">Email</label>
                   <input v-model="form.email" id="email" name="email" type="email" placeholder="nama@email.com"
                     class="w-full border border-charcoal bg-paper px-3.5 py-2.5 text-sm placeholder:text-charcoal/40 focus:border-terracotta" />
                 </div>
@@ -479,13 +489,15 @@
 
               <div class="grid sm:grid-cols-2 gap-4">
                 <div>
-                  <label for="no_wa" class="block font-mono-tech text-[10px] uppercase tracking-wider text-charcoal mb-1.5">No.
+                  <label for="no_wa"
+                    class="block font-mono-tech text-[10px] uppercase tracking-wider text-charcoal mb-1.5">No.
                     WhatsApp</label>
                   <input v-model="form.no_wa" id="no_wa" name="no_wa" type="tel" placeholder="0812xxxxxxxx"
                     class="w-full border border-charcoal bg-paper px-3.5 py-2.5 text-sm placeholder:text-charcoal/40 focus:border-terracotta" />
                 </div>
                 <div>
-                  <label for="subjek" class="block font-mono-tech text-[10px] uppercase tracking-wider text-charcoal mb-1.5">Subjek</label>
+                  <label for="subjek"
+                    class="block font-mono-tech text-[10px] uppercase tracking-wider text-charcoal mb-1.5">Subjek</label>
                   <input v-model="form.subjek" id="subjek" name="subjek" type="text"
                     placeholder="Contoh: aplikasi kasir"
                     class="w-full border border-charcoal bg-paper px-3.5 py-2.5 text-sm placeholder:text-charcoal/40 focus:border-terracotta" />
@@ -493,7 +505,8 @@
               </div>
 
               <div>
-                <label for="pesan" class="block font-mono-tech text-[10px] uppercase tracking-wider text-charcoal mb-1.5">Pesan
+                <label for="pesan"
+                  class="block font-mono-tech text-[10px] uppercase tracking-wider text-charcoal mb-1.5">Pesan
                   *</label>
                 <textarea v-model="form.pesan" id="pesan" name="pesan" rows="4" required
                   placeholder="Ceritakan alur kerja yang ingin dirapikan..."

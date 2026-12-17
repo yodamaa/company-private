@@ -16,7 +16,7 @@ const emit = defineEmits(['submit'])
       <div class="lg:col-span-5">
         <p class="font-mono-tech text-[11px] uppercase tracking-widest text-construction mb-3">05 / Kontak</p>
         <h2 class="font-serif text-2xl sm:text-3xl font-semibold">Mari mulai dari alur kerja Anda</h2>
-        <p class="mt-4 text-sm text-charcoal/75 leading-relaxed max-w-md">Kirim pesan lewat formulir. Data masuk ke Google Sheets kami, lalu tim menghubungi Anda untuk menjadwalkan diskusi 20 menit.</p>
+        <p class="mt-4 text-sm text-charcoal/75 leading-relaxed max-w-md">Kirim pesan lewat formulir. Data masuk ke Google Sheets kami, lalu tim menghubungi Anda untuk menjadwalkan diskusi .</p>
 
         <div class="mt-8 space-y-5">
           <div v-if="info.email">

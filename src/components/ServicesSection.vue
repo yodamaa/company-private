@@ -15,7 +15,7 @@ defineProps({
           <h2 class="font-serif text-2xl sm:text-3xl font-semibold">Yang bisa kami rakit</h2>
         </div>
         <p class="font-mono-tech text-[10px] uppercase tracking-wider text-charcoal/50 max-w-xs leading-relaxed">
-          Harga mulai, lingkup menyesuaikan kebutuhan
+          mulai, lingkup menyesuaikan kebutuhan
         </p>
       </div>
 
@@ -47,8 +47,8 @@ defineProps({
             <p class="text-sm text-charcoal/75 leading-relaxed max-w-xl">{{ item.deskripsi }}</p>
           </div>
           <div class="sm:col-span-3 flex sm:flex-col sm:items-end justify-between sm:justify-center gap-2 sm:text-right">
-            <span class="font-mono-tech text-[10px] uppercase tracking-wider text-charcoal/50">Mulai dari</span>
-            <span class="font-mono-tech text-sm font-medium tabular-nums text-construction">{{ formatRupiah(item.harga_mulai) }}</span>
+            <span class="font-mono-tech text-[10px] uppercase tracking-wider text-charcoal/50">Mulai</span>
+            <!-- <span class="font-mono-tech text-sm font-medium tabular-nums text-construction">{{ formatRupiah(item.harga_mulai) }}</span> -->
             <a href="#kontak" class="font-mono-tech text-[10px] uppercase tracking-wider text-charcoal hover:text-terracotta transition-colors duration-100">Diskusikan</a>
           </div>
         </article>

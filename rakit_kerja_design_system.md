@@ -182,7 +182,7 @@ motion:
 
 - **Nada bicara:** Lugas, membumi, jujur terhadap lingkup kerja, dan berorientasi pada hasil operasional nyata (contoh: *"Laporan kas harian otomatis masuk ke Google Sheets tiap pukul 21.00"* — hindari kata *"Revolusioner"* atau *"Solusi Masa Depan"*).
 - **Kapitalisasi:** *Sentence case* untuk judul editorial dan paragraf; *UPPERCASE* khusus untuk label monospace teknis (`label-md`, `label-sm`).
-- **Label tombol:** Gunakan frasa kata kerja yang jelas tujuannya (`Jadwalkan Diskusi 20 Menit`, `Salin Email`, `Lihat Studi Kasus`).
+- **Label tombol:** Gunakan frasa kata kerja yang jelas tujuannya (`Jadwalkan Diskusi `, `Salin Email`, `Lihat Studi Kasus`).
 - **Angka & format:** Gunakan `tabular-nums` untuk seluruh angka metrik, durasi pengerjaan, dan estimasi biaya dalam Rupiah.
 
 ## Components

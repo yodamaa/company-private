@@ -42,7 +42,7 @@ defineProps({
         </p>
         <div class="mt-9 flex flex-wrap gap-3">
           <a href="#kontak" class="px-6 py-3.5 bg-terracotta text-white font-mono-tech text-[11px] uppercase tracking-wider hover:bg-charcoal transition-colors duration-100">
-            Jadwalkan diskusi 20 menit
+            Jadwalkan diskusi 
           </a>
           <a href="#portofolio" class="px-6 py-3.5 border border-charcoal text-charcoal font-mono-tech text-[11px] uppercase tracking-wider hover:bg-charcoal hover:text-paper transition-colors duration-100">
             Lihat studi kasus
