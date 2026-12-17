@@ -35,13 +35,13 @@ function closeMenu() {
         <a href="#portofolio" class="px-3 py-2 font-mono-tech text-[11px] uppercase tracking-wider text-charcoal/70 dark:text-paper/70 hover:text-charcoal dark:hover:text-paper hover:bg-charcoal/5 dark:hover:bg-paper/10 transition-colors duration-100">Portofolio</a>
         <a href="#tim" class="px-3 py-2 font-mono-tech text-[11px] uppercase tracking-wider text-charcoal/70 dark:text-paper/70 hover:text-charcoal dark:hover:text-paper hover:bg-charcoal/5 dark:hover:bg-paper/10 transition-colors duration-100">Tim</a>
         <a href="#kontak" class="ml-2 px-4 py-2.5 bg-terracotta text-white font-mono-tech text-[11px] uppercase tracking-wider hover:bg-charcoal dark:hover:bg-terracotta/80 transition-colors duration-100">Jadwalkan diskusi</a>
-        <div class="ml-2">
+        <!-- <div class="ml-2">
           <ThemeToggle />
-        </div>
+        </div> -->
       </nav>
 
       <div class="flex items-center gap-2 md:hidden">
-        <ThemeToggle />
+        <!-- <ThemeToggle /> -->
         <button
           @click="mobileMenuOpen = !mobileMenuOpen"
           class="p-2 text-charcoal dark:text-paper hover:bg-charcoal/5 dark:hover:bg-paper/10 transition-colors duration-100"
