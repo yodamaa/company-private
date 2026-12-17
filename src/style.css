@@ -3,10 +3,19 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    --bg-color: #FAF8F4;
+    --text-color: #18181A;
+  }
+  .dark {
+    --bg-color: #18181A;
+    --text-color: #FAF8F4;
+  }
   body {
     font-family: 'PT Sans', sans-serif;
-    background-color: #FAF8F4;
-    color: #18181A;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
   }
 
   h1,
