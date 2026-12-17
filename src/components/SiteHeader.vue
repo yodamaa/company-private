@@ -17,7 +17,7 @@ function closeMenu() {
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
       <a href="#beranda" class="flex items-center gap-3 shrink-0">
         <img
-          :src="info.logo_url || '/gemini-svg-logo.svg'"
+          :src="'/gemini-svg-logo.svg'"
           :alt="info.nama_perusahaan || 'Rakit Kerja'"
           class="h-8 w-auto"
           width="32"
