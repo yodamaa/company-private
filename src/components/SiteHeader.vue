@@ -20,7 +20,7 @@ function closeMenu() {
           v-if="info.logo_url"
           :src="info.logo_url"
           :alt="info.nama_perusahaan"
-          class="h-8 w-8 object-cover border border-charcoal"
+          class="h-8 w-auto"
           width="32"
           height="32"
         />

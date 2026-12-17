@@ -9,7 +9,7 @@ export const FALLBACK_DATA = {
     email: 'halo@rakitkerja.id',
     whatsapp: '6281234567890',
     alamat: 'Jl. Contoh No. 1, Yogyakarta',
-    logo_url: '',
+    logo_url: '/gemini-svg-logo.svg',
     hero_image_url: '',
     jam_operasional: 'Senin - Jumat, 09.00 - 17.00 WIB',
     instagram: '',
