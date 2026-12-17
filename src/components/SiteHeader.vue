@@ -17,18 +17,12 @@ function closeMenu() {
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
       <a href="#beranda" class="flex items-center gap-3 shrink-0">
         <img
-          v-if="info.logo_url"
-          :src="info.logo_url"
-          :alt="info.nama_perusahaan"
+          :src="info.logo_url || '/gemini-svg-logo.svg'"
+          :alt="info.nama_perusahaan || 'Rakit Kerja'"
           class="h-8 w-auto"
           width="32"
           height="32"
         />
-        <span
-          v-else
-          class="h-8 w-8 border border-charcoal flex items-center justify-center font-mono-tech text-[10px] font-medium tracking-wider"
-          aria-hidden="true"
-        >RK</span>
         <span class="font-serif font-bold text-lg tracking-tight leading-none">
           {{ info.nama_perusahaan || 'Rakit Kerja' }}
         </span>
