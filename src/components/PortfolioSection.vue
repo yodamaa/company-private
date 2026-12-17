@@ -56,6 +56,15 @@ const filteredPortofolio = computed(() => {
               height="450"
               loading="lazy"
             />
+            <img
+              v-else-if="proyek.link_demo"
+              :src="`https://api.screenshotmachine.com/?key=YOUR_API_KEY&url=${encodeURIComponent(proyek.link_demo)}&dimension=600x450`"
+              :alt="proyek.judul"
+              class="w-full h-full object-cover"
+              width="600"
+              height="450"
+              loading="lazy"
+            />
             <div v-else class="w-full h-full thumb-grid flex items-center justify-center">
               <span class="font-mono-tech text-[11px] uppercase tracking-widest text-charcoal/40">{{ proyek.id }}</span>
             </div>
