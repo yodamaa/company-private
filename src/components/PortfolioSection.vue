@@ -74,7 +74,7 @@ const filteredPortofolio = computed(() => {
               rel="noopener noreferrer"
               class="mt-5 inline-flex items-center gap-2 font-mono-tech text-[10px] uppercase tracking-wider text-charcoal hover:text-terracotta transition-colors duration-100"
             >
-              Lihat demo
+              {{ proyek.kategori === 'Web App' ? 'Salin Gratis' : 'Lihat demo' }}
               <span class="w-4 h-px bg-current" aria-hidden="true"></span>
             </a>
           </div>
