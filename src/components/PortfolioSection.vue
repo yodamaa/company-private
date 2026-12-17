@@ -16,6 +16,17 @@ const filteredPortofolio = computed(() => {
   if (activeKategori.value === 'Semua') return props.portofolio
   return props.portofolio.filter((p) => p.kategori === activeKategori.value)
 })
+
+const lightbox = ref({ open: false, src: '', alt: '' })
+
+function bukaLightbox(proyek) {
+  if (!proyek.gambar_url) return
+  lightbox.value = { open: true, src: proyek.gambar_url, alt: proyek.judul }
+}
+
+function tutupLightbox() {
+  lightbox.value.open = false
+}
 </script>
 
 <template>
@@ -47,15 +58,22 @@ const filteredPortofolio = computed(() => {
       <div v-if="filteredPortofolio.length" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         <article v-for="proyek in filteredPortofolio" :key="proyek.id" class="border border-charcoal flex flex-col bg-paper">
           <div class="aspect-[4/3] border-b border-charcoal overflow-hidden">
-            <img
+            <button
               v-if="proyek.gambar_url"
-              :src="proyek.gambar_url"
-              :alt="proyek.judul"
-              class="w-full h-full object-cover"
-              width="600"
-              height="450"
-              loading="lazy"
-            />
+              type="button"
+              @click="bukaLightbox(proyek)"
+              class="w-full h-full cursor-zoom-in"
+              :aria-label="'Perbesar gambar ' + proyek.judul"
+            >
+              <img
+                :src="proyek.gambar_url"
+                :alt="proyek.judul"
+                class="w-full h-full object-cover"
+                width="600"
+                height="450"
+                loading="lazy"
+              />
+            </button>
             <div v-else class="w-full h-full thumb-grid flex items-center justify-center">
               <span class="font-mono-tech text-[11px] uppercase tracking-widest text-charcoal/40">{{ proyek.id }}</span>
             </div>
@@ -89,5 +107,33 @@ const filteredPortofolio = computed(() => {
         >Tampilkan semua</button>
       </div>
     </div>
+
+    <!-- Lightbox -->
+    <Teleport to="body">
+      <div
+        v-if="lightbox.open"
+        class="fixed inset-0 z-[999] flex items-center justify-center bg-charcoal/90 p-4"
+        role="dialog"
+        aria-modal="true"
+        :aria-label="lightbox.alt"
+        @click="tutupLightbox"
+      >
+        <button
+          type="button"
+          class="absolute top-4 right-4 text-paper text-2xl font-mono-tech leading-none hover:text-terracotta transition-colors duration-100"
+          aria-label="Tutup"
+          @click.stop="tutupLightbox"
+        >&times;</button>
+        <img
+          :src="lightbox.src"
+          :alt="lightbox.alt"
+          class="max-w-full max-h-[85vh] border border-paper"
+          @click.stop
+        />
+        <p class="absolute bottom-4 left-1/2 -translate-x-1/2 font-mono-tech text-[11px] uppercase tracking-wider text-paper/80">
+          {{ lightbox.alt }}
+        </p>
+      </div>
+    </Teleport>
   </section>
 </template>
