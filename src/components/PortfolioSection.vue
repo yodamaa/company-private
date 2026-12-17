@@ -16,10 +16,6 @@ const filteredPortofolio = computed(() => {
   if (activeKategori.value === 'Semua') return props.portofolio
   return props.portofolio.filter((p) => p.kategori === activeKategori.value)
 })
-
-// Ambil API key dari environment (akan di-replace Vite saat build)
-const SCREENSHOT_API_KEY = import.meta.env.VITE_SCREENSHOT_API_KEY || ''
-const screenshotBaseURL = `https://api.screenshotmachine.com/?key=${SCREENSHOT_API_KEY}&url=`
 </script>
 
 <template>
@@ -51,18 +47,9 @@ const screenshotBaseURL = `https://api.screenshotmachine.com/?key=${SCREENSHOT_A
       <div v-if="filteredPortofolio.length" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
         <article v-for="proyek in filteredPortofolio" :key="proyek.id" class="border border-charcoal flex flex-col bg-paper">
           <div class="aspect-[4/3] border-b border-charcoal overflow-hidden">
-            <!-- <img
+            <img
               v-if="proyek.gambar_url"
               :src="proyek.gambar_url"
-              :alt="proyek.judul"
-              class="w-full h-full object-cover"
-              width="600"
-              height="450"
-              loading="lazy"
-            /> -->
-            <img
-              v-if="proyek.link_demo"
-              :src="screenshotBaseURL + encodeURIComponent(proyek.link_demo) + '&dimension=600x450'"
               :alt="proyek.judul"
               class="w-full h-full object-cover"
               width="600"
@@ -82,7 +69,7 @@ const screenshotBaseURL = `https://api.screenshotmachine.com/?key=${SCREENSHOT_A
             <p class="mt-2 text-sm text-charcoal/75 leading-relaxed flex-1">{{ proyek.deskripsi }}</p>
             <a
               v-if="proyek.link_demo"
-              :href="proyek.link_demo"
+              :href="proyek.kategori === 'Web App' ? proyek.link_salin : proyek.link_demo"
               target="_blank"
               rel="noopener noreferrer"
               class="mt-5 inline-flex items-center gap-2 font-mono-tech text-[10px] uppercase tracking-wider text-charcoal hover:text-terracotta transition-colors duration-100"
